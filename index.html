@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#141316">
+<title>John Rich — Lead Roblox Developer &amp; Game Designer</title>
+<meta name="description" content="Roblox gameplay engineering, procedural worlds and game design by John Rich. Explore Planet Frontier, Airplane Simulator, Criminal Tycoon and more.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="John Rich — Lead Roblox Developer">
+<meta property="og:description" content="I made the planes fly in Airplane Simulator and kept the cars on the ground in Criminal Tycoon. Now I’m building Planet Frontier solo.">
+<meta property="og:image" content="media/share.jpg">
+<meta property="og:image:alt" content="John Rich, lead Roblox developer and game designer. Planet Frontier at sunset.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="orbit.svg">
+<link rel="stylesheet" href="style.css">
+<script src="site.js" defer></script>
+</head>
+<body id="top">
+<a href="#work" class="skip">Skip to projects</a>
+<svg aria-hidden="true" class="icons" xmlns="http://www.w3.org/2000/svg">
+ <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+ <symbol id="down" viewBox="0 0 24 24"><path d="M12 2v19m-8-8 8 8 8-8"/></symbol>
+ <symbol id="play" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M5 3.6q0-2 1.8-1L21 11q1.6 1 0 2L6.8 21.4q-1.8 1-1.8-1Z"/></symbol>
+ <symbol id="spark" viewBox="0 0 32 32"><path d="M16 0v32M0 16h32M5 5l22 22M5 27 27 5" stroke-width="3"/></symbol>
+</svg>
+<header>
+ <nav class="wrap mainnav" aria-label="Main">
+  <a href="#top" class="brand"><img src="orbit.svg" alt="" width="48" height="42"><span>John Rich</span></a>
+  <a class="wide" href="#work">Work</a><a class="wide" href="#about">About</a>
+  <a class="resume" href="John-Rich.pdf" target="_blank" rel="noopener">Resume <svg><use href="#out"/></svg></a>
+  <a href="#contact" class="pill outline">Get in touch <svg><use href="#out"/></svg></a>
+ </nav>
+</header>
+<main>
+ <section class="hero" aria-labelledby="headline">
+  <div class="scenery"><img id="backdrop" fetchpriority="high" src="media/sunset.webp" alt="A rabbit-eared explorer runs beneath an enormous amber sun in Planet Frontier."></div>
+  <div class="wrap cover">
+   <div class="intro">
+    <p class="label"><span class="rule"></span> Lead Roblox developer <span class="slash">/</span> Game designer</p>
+    <h1 id="headline">John <em>Rich</em></h1>
+    <p class="pitch">I made the planes fly in <a href="#airplane">Airplane Simulator</a> and kept the cars on the ground in <a href="#tycoon">Criminal Tycoon</a>. <span>Now I’m building a universe on my own.</span></p>
+    <div class="actions">
+     <button class="pill primary" data-video="planet"><svg><use href="#play"/></svg>Watch Planet Frontier <span class="time">0:43</span></button>
+     <a href="#work" class="more">Explore work <svg><use href="#down"/></svg></a>
+    </div>
+   </div>
+   <div class="gallery" role="group" aria-label="Planet Frontier landscapes">
+    <div class="caption"><strong>Planet Frontier</strong><span class="label">Solo · In development</span></div>
+    <div id="scenes">
+     <button aria-pressed="true" aria-label="Sunset" data-scene="sunset"><img src="media/sunset.webp" alt=""></button>
+     <button aria-pressed="false" aria-label="Mountain range" data-scene="planet"><img src="media/planet.webp" alt=""></button>
+     <button aria-pressed="false" aria-label="Violet valley" data-scene="valley"><img src="media/valley.webp" alt=""></button>
+    </div>
+   </div>
+  </div>
+ </section>
+ <section id="frontier" class="wrap block">
+  <div class="feature">
+   <div><p class="label"><svg><use href="#spark"/></svg>Solo developer · Private build</p><h2>Planet Frontier</h2></div>
+   <div><p>You can walk all the way around any planet in the game and end up right where you landed. It might take you a few days!</p>
+   <p>There are infinitely many of these worlds, each the size of a planet. I built a generator for everything from the mountains and the plants to the aliens and even the sound effects.</p>
+   <p>Everything in this reel is my own work, just over a month into development.</p></div>
+  </div>
+  <div class="strip">
+   <button data-photo="survey"><img loading="lazy" src="media/survey.webp" alt="A planet’s interactive surface chart"></button>
+   <button data-photo="alien"><img loading="lazy" src="media/alien.webp" alt="A curious green alien on a bright green planet"></button>
+   <button data-photo="plant"><img loading="lazy" src="media/plant.png" alt="Alien plants in bloom on Quorriath, seen through the field scanner"></button>
+   <button data-photo="grapple"><img loading="lazy" src="media/grapple.webp" alt="Grappling up a striped mountain"></button>
+  </div>
+ </section>
+ <section id="work" class="wrap block">
+  <div class="heading"><h2>My work</h2><span class="label">10+ years on Roblox</span></div>
+  <div class="grid">
+   <article id="airplane">
+    <button class="still" data-video="flight" aria-label="Play Airplane Simulator, 25 seconds"><img src="media/flight.webp" alt="A jet banks over the ocean"><span class="play"><svg><use href="#play"/></svg>Watch 0:25</span></button>
+    <h3><a href="https://www.roblox.com/games/6938764986/Airplane-Simulator">Airplane Simulator <svg><use href="#out"/></svg></a></h3>
+    <div class="meta label">Lead programmer <span>221M+ visits</span></div>
+    <p>I built almost the entire flight system. My favorite part was the camera. A little movement there goes a long way toward making a passenger jet feel like it weighs a few hundred tons.</p>
+    <details><summary>How I handed off the code</summary><p>I programmed most of the core gameplay, including tasks, missions, NPCs and shop UI. I knew another programmer would take over, so I split the systems into modules they could follow and extend.</p></details>
+   </article>
+   <article id="tycoon">
+    <button class="still" data-video="tycoon" aria-label="Play Criminal Tycoon vehicles and gadgets, 28 seconds"><img src="media/tycoon.webp" alt="A blue sports car takes a hard turn"><span class="play"><svg><use href="#play"/></svg>Watch 0:28</span></button>
+    <h3><a href="https://www.roblox.com/games/14218711698/Criminal-Tycoon">Criminal Tycoon <svg><use href="#out"/></svg></a></h3>
+    <div class="meta label">Gameplay programmer <span>138M+ visits</span></div>
+    <p>27 Interactive hired me because the cars kept flipping on tight turns. That one fix turned into a full-time job. I ended up building the radar, attack drone and airstrike, too.</p>
+    <details><summary>Joining an existing team</summary><p>I’d never worked with Knit before. A few weeks in, I was shipping features alongside the lead programmer. I also moved parts of the tycoon to the client and worked on streaming, level of detail and NPC pathfinding.</p></details>
+   </article>
+   <article id="garden">
+    <button class="still" data-video="garden" aria-label="Watch Garden Frontier procedural animation, 31 seconds"><img loading="lazy" src="media/garden.webp" alt="An enormous canopy of procedural plants in pink, green and blue"><span class="play"><svg><use href="#play"/></svg>Watch 0:31</span></button>
+    <h3><a href="https://www.roblox.com/games/111440567909877/The-Garden-Frontier">Garden Frontier <svg><use href="#out"/></svg></a></h3>
+    <div class="meta label">Solo developer <span>800K+ visits</span></div>
+    <p>Someone grew a plant that looked like a ladybug in my gardening game. I never modeled one. The generator just happened to put the right shapes together, and that’s my favorite thing about it.</p>
+    <details><summary>Animating 500 plants on mobile</summary><p>One plant can have hundreds of moving parts. Now picture a garden full of them, running on a phone. I optimized the game to handle up to 500 animated plants per session.</p></details>
+   </article>
+   <article id="space">
+    <button class="still" data-video="space" aria-label="Play Space Frontier, 27 seconds"><img loading="lazy" src="media/space.webp" alt="A small red spaceship approaches a green world"><span class="play"><svg><use href="#play"/></svg>Watch 0:27</span></button>
+    <h3><a href="https://www.roblox.com/games/226724306/Space-Frontier-UNCOPYLOCKED">Space Frontier <svg><use href="#out"/></svg></a></h3>
+    <div class="meta label">Solo developer <span>2.4M+ visits · Roblox featured</span></div>
+    <p>This is where it all started. I released Space Frontier over 10 years ago. It was my first solo game, and Roblox featured it. You could build a spaceship piece by piece and fly it to any of 500 planets.</p>
+    <details><summary>Why I kept spaceflight in 2D</summary><p>I wanted you to see a planet you liked and fly straight to it. So I kept the ships and stars on the same plane and moved everything close enough that you’d spend most of your time exploring.</p></details>
+   </article>
+  </div>
+ </section>
+ <section id="about" class="wrap block feature">
+  <div><p class="label"><svg><use href="#spark"/></svg> About John</p><h2>Why Roblox?</h2></div>
+  <div><p>I taught myself to program. More than ten years into building games on Roblox, my favorite kind of idea is still the one that makes me think, “Can Roblox even do that?”</p>
+   <p><strong>But my biggest strength is that I understand what makes a mechanic fun.</strong> Not just whether it works or looks impressive, but whether it feels good enough to come back to. That’s the difference between a gun with a fancy animation and a gun with impact you can feel.</p>
+   <p>I could spend all afternoon on the half second between the rope catching a cliff and your feet leaving the ground. I want you to get to the top and immediately look for another cliff.</p>
+   <p>I’m just as comfortable untangling somebody else’s Luau as I am starting from scratch. I’ve learned the hard way to write code the next programmer can actually follow.</p>
+   <a class="textlink" href="John-Rich.pdf" target="_blank" rel="noopener">View resume <svg><use href="#out"/></svg></a></div>
+ </section>
+ <footer id="contact"><div class="wrap">
+  <p class="label">Open to lead and senior roles &amp; substantial contracts</p>
+  <h2>What are we building?</h2>
+  <div class="emailrow"><a class="email" href="mailto:sloomingbla@gmail.com">sloomingbla@gmail.com <svg><use href="#out"/></svg></a><button id="copy-email">Copy email</button></div>
+  <div class="contacts">
+   <a href="https://www.roblox.com/users/579957/profile">Roblox <b>@Every0nePers0n</b> <svg><use href="#out"/></svg></a>
+   <button id="discord" title="Copy Discord username"><span>Discord</span> <b>every0nepers0n</b> <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M16 5V3H3v13h2"/></svg></button>
+   <span role="status" id="copy-status"></span>
+  </div>
+  <p class="fund">Interested in backing Planet Frontier? <a href="mailto:sloomingbla@gmail.com?subject=Planet%20Frontier%20funding">Ask me about funding</a></p>
+  <div class="bottom"><a class="brand" href="#top"><img src="orbit.svg" alt="" width="42" height="36">John Rich</a><a href="#top" class="more">Back to top <svg><use href="#down"/></svg></a></div>
+ </div></footer>
+</main>
+<dialog aria-labelledby="media-title">
+ <div class="rail"><span id="media-title"></span><button id="close" autofocus aria-label="Close viewer">×</button></div>
+ <div id="viewer"></div><nav id="chapters" aria-label="Jump to a moment"></nav><p id="context"></p>
+</dialog>
+</body>
+</html>
+
